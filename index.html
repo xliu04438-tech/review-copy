@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>有巢氏房屋-台東傳廣加盟店好評助手</title>
+    <style>
+        :root {
+            --primary-red: #cf0a2c;
+            --secondary-gold: #f39c12;
+            --google-blue: #4285F4;
+            --bg-color: #f8f9fa;
+        }
+        body { 
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif; 
+            margin: 0; padding: 20px 10px;
+            background: linear-gradient(180deg, #ffffff 0%, #f0f2f5 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 450px; margin: auto; 
+            background: white; border-radius: 24px; 
+            overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border: 1px solid #eee;
+        }
+        .header { 
+            background: var(--primary-red); color: white; padding: 35px 20px; 
+            text-align: center;
+        }
+        .header h1 { margin: 0; font-size: 26px; letter-spacing: 2px; }
+        .header p { margin: 8px 0 0; opacity: 0.9; font-size: 15px; font-weight: 300; }
+        
+        .content { padding: 25px 20px; }
+        .instruction-text { 
+            text-align: center; color: #666; font-size: 15px; 
+            margin-bottom: 25px; line-height: 1.6;
+        }
+
+        .section-title { 
+            text-align: left; font-weight: bold; color: var(--primary-red);
+            margin: 0 0 15px 5px; font-size: 18px; display: flex; align-items: center;
+        }
+        .section-title::before {
+            content: ""; display: inline-block; width: 6px; height: 20px; 
+            background: var(--primary-red); margin-right: 10px; border-radius: 3px;
+        }
+
+        .copy-list { display: flex; flex-direction: column; gap: 12px; }
+        .copy-item {
+            background: #fff; border: 1.5px solid #f0f0f0; border-radius: 16px;
+            padding: 18px; text-align: left; font-size: 15px; line-height: 1.5;
+            cursor: pointer; transition: all 0.2s ease; position: relative;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+        .copy-item:active { 
+            transform: scale(0.97); 
+            background: #fff9f0; 
+            border-color: var(--secondary-gold);
+            box-shadow: 0 2px 10px rgba(243, 156, 18, 0.1);
+        }
+        .copy-item::after {
+            content: "點擊複製範本"; position: absolute; right: 15px; bottom: 6px;
+            font-size: 11px; color: #ccc; font-weight: bold;
+        }
+
+        .footer-action {
+            background: white; padding: 30px 20px;
+            border-top: 1px solid #eee; text-align: center;
+        }
+        .google-btn {
+            display: block; background: var(--google-blue); color: white;
+            text-decoration: none; padding: 20px; border-radius: 50px;
+            font-weight: bold; font-size: 18px; 
+            box-shadow: 0 10px 20px rgba(66, 133, 244, 0.3);
+            transition: transform 0.2s;
+        }
+        .google-btn:active { transform: translateY(2px); }
+        
+        #toast {
+            visibility: hidden; background: rgba(0,0,0,0.85); color: white;
+            padding: 14px 28px; border-radius: 50px; position: fixed;
+            top: 30px; left: 50%; transform: translateX(-50%); z-index: 1000;
+            font-weight: bold; font-size: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div id="toast">✅ 已複製好評，請準備貼上</div>
+
+<div class="container">
+    <div class="header">
+        <h1>台東有巢氏房屋</h1>
+        <p>執業30年的佩佩代書｜地政大小事，找佩佩代書</p>
+    </div>
+
+    <div class="content">
+        <p class="instruction-text">您的鼓勵是我們最大的動力！<br>請選擇下方滿意的範本，點擊即可自動複製：</p>
+
+        <div class="section-title">優秀業務團隊服務</div>
+        <div class="copy-list">
+        <button class="copy-item" onclick="copy('特別感謝佩佩代書，專業度滿分！整個過戶流程講解得非常清晰，讓我們買房過程非常安心。')">
+            <span class="icon">🖋️</span> 特別感謝佩佩代書專業協助，過戶流程清晰安心！
+        </button>
+
+        <button class="copy-item" onclick="copy('佩佩代書辦事效率極高，所有文件處理得井井有條，法律細節把關得很嚴謹，非常值得信賴！')">
+            <span class="icon">📝</span> 辦事效率極高，文件處理井井有條，專業度滿分。
+        </button>
+
+        <button class="copy-item" onclick="copy('第一次買房很多細節不懂，還好有佩佩代書耐心把關風險，法律諮詢專業又到位，大力推薦！')">
+            <span class="icon">💎</span> 耐心把關風險，法律諮詢專業到位，新手買房首選。
+        </button>
+
+        <button class="copy-item" onclick="copy('佩佩代書服務態度親切，對稅務規費的計算非常精確，省去了我們很多麻煩，真的很專業。')">
+            <span class="icon">📊</span> 服務態度親切，稅務精確計算，省去超多麻煩。
+        </button>
+
+        <button class="copy-item" onclick="copy('簽約過程佩佩代書非常仔細，每項條款都解釋得清清楚楚，展現出高度的職業素養，大推！')">
+            <span class="icon">⚖️</span> 簽約過程非常仔細，條款解釋清楚，素養極高。
+        </button>
+
+        <button class="copy-item" onclick="copy('很滿意佩佩代書的服務，進度回報很主動，讓我們能隨時掌握辦理狀況，效率與專業兼具。')">
+            <span class="icon">📱</span> 進度回報主動，隨時掌握狀況，效率與專業兼具。
+        </button>
+
+        <button class="copy-item" onclick="copy('佩佩代書對於房地產法令瞭若指掌，解決問題的速度非常快，幫我們處理了很多棘手問題，太強了！')">
+            <span class="icon">🚀</span> 法令瞭若指掌，解決棘手問題速度快，專業實力強。
+        </button>
+
+        <button class="copy-item" onclick="copy('強烈推薦佩佩代書，在權益把關上非常用心且專業，是台東地區數一數二的地政士首選。')">
+            <span class="icon">🤝</span> 權益把關用心，是台東地區數一數二的專業首選。
+        </button>
+
+        <button class="copy-item" onclick="copy('感謝佩佩代書提供完善的稅務建議，讓交易順利完成，服務品質真的沒話說，專業又有耐心！')">
+            <span class="icon">🏅</span> 完善稅務建議讓交易順利完成，專業與耐心兼具。
+        </button>
+
+        <button class="copy-item" onclick="copy('佩佩代書與銀行端配合默契極佳，撥款流程非常順暢，細節處理到位，讓購屋體驗非常完美。')">
+            <span class="icon">🏦</span> 與銀行配合默契佳，撥款流程順暢，細節處理到位。
+        </button>
+    </div>
+
+
+    <div class="footer-action">
+        <p style="margin-bottom:15px; font-weight:bold; color:#444;">👇 複製後請點擊下方按鈕貼上 👇</p>
+        <a href="https://maps.app.goo.gl/AvcJ5VVbAoZiHafE6?g_st=al" class="google-btn" target="_blank">前往 Google 發表五星好評</a>
+    </div>
+</div>
+
+<script>
+    function copy(text) {
+        navigator.clipboard.writeText(text).then(() => {
+            const toast = document.getElementById("toast");
+            toast.style.visibility = "visible";
+            setTimeout(() => { toast.style.visibility = "hidden"; }, 2500);
+        });
+    }
+</script>
+
+</body>
+</html>
